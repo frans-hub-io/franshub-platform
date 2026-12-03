@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Signed test tokens of the OIDC tests"
+paths = ['''^crates/franshub-oidc/tests/data/''']
